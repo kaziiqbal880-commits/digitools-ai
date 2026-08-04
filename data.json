@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "title": "ChatGPT",
+        "description": "AI chatbot for writing, coding, and learning.\nSupports conversations, research, and problem-solving.",
+        "price": 20,
+        "image": "https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg",
+        "status": "popular"
+    },
+    {
+        "id": 2,
+        "title": "Google Gemini",
+        "description": "Google's multimodal AI assistant.\nGreat for research, coding, and productivity.",
+        "price": 20,
+        "image": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Google-gemini-icon.svg",
+        "status": "mostwanted"
+    },
+    {
+        "id": 3,
+        "title": "Claude",
+        "description": "AI assistant focused on long conversations.\nExcellent for analysis and document handling.",
+        "price": 20,
+        "image": "https://i.ibb.co/5WWCWtvc/claude.jpg",
+        "status": "favourite"
+    },
+    {
+        "id": 4,
+        "title": "Perplexity AI",
+        "description": "AI-powered search engine.\nProvides answers with cited sources.",
+        "price": 20,
+        "image": "https://i.ibb.co/Hf3Yk7nk/perplexity.png",
+        "status": "popular"
+    },
+    {
+        "id": 5,
+        "title": "Grammarly",
+        "description": "AI writing assistant for grammar and style.\nImproves clarity and tone instantly.",
+        "price": 12,
+        "image": "https://i.ibb.co/FLRgqJgP/gammerly.png",
+        "status": "favourite"
+    },
+    {
+        "id": 7,
+        "title": "GitHub Copilot",
+        "description": "AI coding assistant for developers.\nSuggests code and explains programming concepts.",
+        "price": 10,
+        "image": "https://upload.wikimedia.org/wikipedia/commons/9/91/Octicons-mark-github.svg",
+        "status": "popular"
+    }
+]
