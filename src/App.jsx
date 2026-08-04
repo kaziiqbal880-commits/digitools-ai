@@ -13,7 +13,7 @@ function App() {
   // console.log(carts)
 
 
-  const fetchPromise = fetch("/data.json")
+  const fetchPromise = fetch(`${import.meta.env.BASE_URL}data.json`)
     .then(res => res.json())
   return (
     <>
